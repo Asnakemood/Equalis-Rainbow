@@ -134,7 +134,7 @@
     "upgradeCta": "升級為正式帳戶",
     "errorInvalidEmail": "電郵格式看起來不太對。",
     "errorPasswordTooShort": "密碼至少需要 8 個字元。",
-    "errorEmailTaken": "這個電子郵件已經註冊過了，試試直接登入。",
+    "errorEmailTaken": "這個電郵已經註冊過了，試試直接登入。",
     "errorInvalidCredentials": "電郵或密碼不正確。",
     "errorGeneric": "出了點問題，請稍後再試。",
     "dangerTitle": "刪除帳號",
